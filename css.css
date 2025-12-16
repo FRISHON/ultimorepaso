@@ -1,0 +1,15 @@
+h1 {
+  font-family: 'Arial Black', Arial, sans-serif; /* Fuente gruesa y moderna */
+  font-size: 3rem; /* Tamaño grande para destacar */
+  color: #2c3e50; /* Color azul oscuro elegante */
+  text-align: center; /* Centrar el texto */
+  text-transform: uppercase; /* Texto en mayúsculas */
+  letter-spacing: 0.1em; /* Espaciado entre letras para mejor legibilidad */
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3); /* Sombra sutil para profundidad */
+  margin: 20px 0; /* Espaciado arriba y abajo */
+  padding: 10px 20px; /* Espaciado interno */
+  border-bottom: 4px solid #2980b9; /* Línea decorativa debajo */
+  background: linear-gradient(90deg, #3498db, #2980b9); /* Degradado de fondo */
+  color: white; /* Texto blanco para contraste con el fondo */
+  border-radius: 8px; /* Bordes redondeados */
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Sombra externa para
